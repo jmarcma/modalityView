@@ -27,9 +27,73 @@ class Database extends Config
     public array $default = [
         'DSN'          => '',
         'hostname'     => 'localhost',
-        'username'     => '',
-        'password'     => '',
-        'database'     => '',
+        'username'     => 'modalityview',
+        'password'     => '@2025Modality',
+        'database'     => 'ModalityView',
+        'DBDriver'     => 'MySQLi',
+        'DBPrefix'     => '',
+        'pConnect'     => false,
+        'DBDebug'      => true,
+        'charset'      => 'utf8mb4',
+        'DBCollat'     => 'utf8mb4_general_ci',
+        'swapPre'      => '',
+        'encrypt'      => false,
+        'compress'     => false,
+        'strictOn'     => false,
+        'failover'     => [],
+        'port'         => 3306,
+        'numberNative' => false,
+        'foundRows'    => false,
+        'dateFormat'   => [
+            'date'     => 'Y-m-d',
+            'datetime' => 'Y-m-d H:i:s',
+            'time'     => 'H:i:s',
+        ],
+    ];
+
+    /**
+     * Connexió a la base de dades de Parametritzacions (Muse ECG)
+     *
+     * @var array<string, mixed>
+     */
+    public array $parametritzacions = [
+        'DSN'          => '',
+        'hostname'     => 'svrintegracio3',
+        'username'     => 'parametritzacions',
+        'password'     => 'Param2023',
+        'database'     => 'Parametritzacions',
+        'DBDriver'     => 'MySQLi',
+        'DBPrefix'     => '',
+        'pConnect'     => false,
+        'DBDebug'      => true,
+        'charset'      => 'utf8mb4',
+        'DBCollat'     => 'utf8mb4_general_ci',
+        'swapPre'      => '',
+        'encrypt'      => false,
+        'compress'     => false,
+        'strictOn'     => false,
+        'failover'     => [],
+        'port'         => 3306,
+        'numberNative' => false,
+        'foundRows'    => false,
+        'dateFormat'   => [
+            'date'     => 'Y-m-d',
+            'datetime' => 'Y-m-d H:i:s',
+            'time'     => 'H:i:s',
+        ],
+    ];
+
+    /**
+     * Connexió a la base de dades de Codificació (Anonimitzador)
+     *
+     * @var array<string, mixed>
+     */
+    public array $codifica = [
+        'DSN'          => '',
+        'hostname'     => 'localhost',
+        'username'     => 'codifica',
+        'password'     => 'CodificaHash',
+        'database'     => 'bdcodifica',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,
